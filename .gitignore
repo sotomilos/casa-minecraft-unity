@@ -1,0 +1,35 @@
+# Unity generated
+[Ll]ibrary/
+[Tt]emp/
+[Bb]uild/
+[Bb]uilds/
+obj/
+*.csproj
+*.unityproj
+*.sln
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+memorycapturedump.*
+*.apk
+*.aab
+
+# Visual Studio / Rider
+.vscode/
+.vs/
+.idea/
+
+# Unity cache server
+sysinfo.txt
+
+# Asset meta files (keep meta in repo for GUID stability)
+# (No ignorar *.meta, Unity necesita .meta; se ignoran binarios grandes con LFS si hace falta)
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
